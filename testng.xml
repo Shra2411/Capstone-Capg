@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Cucumber + API Suite">
+
+    <test name="All Tests">
+        <classes>
+            <class name="runners.TestRunner"/>
+            <class name="api.tests.UserAPITest"/>   <!-- 🔥 ADD THIS -->
+        </classes>
+    </test>
+
+</suite>
