@@ -25,12 +25,14 @@ pipeline {
         }
 
         stage('Allure Report') {
-            steps {
-                allure includeProperties: false,
-                       jdk: '',
-                       results: [[path: 'target/allure-results']]
-            }
-        }
+    steps {
+        allure([
+            includeProperties: false,
+            jdk: '',
+            results: [[path: 'target/allure-results']]
+        ])
+    }
+}
     }
 
     post {
