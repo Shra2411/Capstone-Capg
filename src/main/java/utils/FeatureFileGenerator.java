@@ -22,7 +22,7 @@ public class FeatureFileGenerator {
             BufferedWriter writer = new BufferedWriter(new FileWriter(featurePath));
 
             // Write Feature Header
-            writer.write("Feature: OpenCart Login\n\n");
+            writer.write("Feature: Swag Labs Login\n\n");
             int rows = sheet.getPhysicalNumberOfRows();
 
             for (int i = 1; i <= sheet.getLastRowNum(); i++) {
