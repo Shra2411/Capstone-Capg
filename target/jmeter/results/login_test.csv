@@ -1,0 +1,151 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1777012707749,5325,HTTP Request,200,OK,Thread Group 1-1,text,true,,2364,240,6,6,https://www.saucedemo.com/,2184,0,1539
+1777012707749,2191,HTTP Request-0,301,Moved Permanently,Thread Group 1-1,text,true,,658,120,6,6,http://www.saucedemo.com/,2184,0,1539
+1777012709943,3131,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,1706,120,6,6,https://www.saucedemo.com/,3131,0,2266
+1777012709546,3528,HTTP Request,200,OK,Thread Group 1-3,text,true,,2356,240,6,6,https://www.saucedemo.com/,1176,0,378
+1777012709546,1176,HTTP Request-0,301,Moved Permanently,Thread Group 1-3,text,true,,658,120,6,6,http://www.saucedemo.com/,1176,0,378
+1777012710723,2351,HTTP Request-1,200,OK,Thread Group 1-3,text,true,,1698,120,6,6,https://www.saucedemo.com/,2351,0,1486
+1777012708546,5231,HTTP Request,200,OK,Thread Group 1-2,text,true,,2364,240,7,7,https://www.saucedemo.com/,1387,0,742
+1777012708546,1394,HTTP Request-0,301,Moved Permanently,Thread Group 1-2,text,true,,658,120,7,7,http://www.saucedemo.com/,1387,0,742
+1777012709943,3834,HTTP Request-1,200,OK,Thread Group 1-2,text,true,,1706,120,7,7,https://www.saucedemo.com/,3834,0,3138
+1777012713078,1215,HTTP Request,200,OK,Thread Group 1-1,text,true,,2364,240,7,7,https://www.saucedemo.com/,695,0,0
+1777012713078,695,HTTP Request-0,301,Moved Permanently,Thread Group 1-1,text,true,,658,120,7,7,http://www.saucedemo.com/,695,0,0
+1777012713773,520,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,1706,120,7,7,https://www.saucedemo.com/,520,0,0
+1777012713075,1219,HTTP Request,200,OK,Thread Group 1-3,text,true,,2356,240,7,7,https://www.saucedemo.com/,700,0,0
+1777012713075,700,HTTP Request-0,301,Moved Permanently,Thread Group 1-3,text,true,,658,120,7,7,http://www.saucedemo.com/,700,0,0
+1777012713776,518,HTTP Request-1,200,OK,Thread Group 1-3,text,true,,1698,120,7,7,https://www.saucedemo.com/,518,0,0
+1777012713776,819,HTTP Request,200,OK,Thread Group 1-2,text,true,,2364,240,8,8,https://www.saucedemo.com/,517,0,0
+1777012713776,517,HTTP Request-0,301,Moved Permanently,Thread Group 1-2,text,true,,658,120,8,8,http://www.saucedemo.com/,517,0,0
+1777012714293,302,HTTP Request-1,200,OK,Thread Group 1-2,text,true,,1706,120,8,8,https://www.saucedemo.com/,302,0,0
+1777012711543,3071,HTTP Request,200,OK,Thread Group 1-5,text,true,,2360,240,8,8,https://www.saucedemo.com/,1638,0,1109
+1777012711543,1638,HTTP Request-0,301,Moved Permanently,Thread Group 1-5,text,true,,654,120,8,8,http://www.saucedemo.com/,1638,0,1109
+1777012713181,1433,HTTP Request-1,200,OK,Thread Group 1-5,text,true,,1706,120,8,8,https://www.saucedemo.com/,1433,0,1121
+1777012710541,4102,HTTP Request,200,OK,Thread Group 1-4,text,true,,2352,240,8,8,https://www.saucedemo.com/,2640,0,2111
+1777012710541,2640,HTTP Request-0,301,Moved Permanently,Thread Group 1-4,text,true,,654,120,8,8,http://www.saucedemo.com/,2640,0,2111
+1777012713181,1462,HTTP Request-1,200,OK,Thread Group 1-4,text,true,,1698,120,8,8,https://www.saucedemo.com/,1462,0,1120
+1777012714294,464,HTTP Request,200,OK,Thread Group 1-1,text,true,,2364,240,8,8,https://www.saucedemo.com/,301,0,0
+1777012714294,301,HTTP Request-0,301,Moved Permanently,Thread Group 1-1,text,true,,658,120,8,8,http://www.saucedemo.com/,301,0,0
+1777012714596,162,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,1706,120,8,8,https://www.saucedemo.com/,162,0,0
+1777012714596,633,HTTP Request,200,OK,Thread Group 1-2,text,true,,2364,240,8,8,https://www.saucedemo.com/,160,0,0
+1777012714596,160,HTTP Request-0,301,Moved Permanently,Thread Group 1-2,text,true,,658,120,8,8,http://www.saucedemo.com/,160,0,0
+1777012714294,935,HTTP Request,200,OK,Thread Group 1-3,text,true,,2356,240,8,8,https://www.saucedemo.com/,303,0,0
+1777012714757,472,HTTP Request-1,200,OK,Thread Group 1-2,text,true,,1706,120,8,8,https://www.saucedemo.com/,472,0,0
+1777012714294,303,HTTP Request-0,301,Moved Permanently,Thread Group 1-3,text,true,,658,120,8,8,http://www.saucedemo.com/,303,0,0
+1777012714598,631,HTTP Request-1,200,OK,Thread Group 1-3,text,true,,1698,120,8,8,https://www.saucedemo.com/,631,0,0
+1777012712542,2688,HTTP Request,200,OK,Thread Group 1-6,text,true,,2356,240,8,8,https://www.saucedemo.com/,1277,0,337
+1777012712542,1277,HTTP Request-0,301,Moved Permanently,Thread Group 1-6,text,true,,658,120,8,8,http://www.saucedemo.com/,1277,0,337
+1777012713819,1411,HTTP Request-1,200,OK,Thread Group 1-6,text,true,,1698,120,8,8,https://www.saucedemo.com/,1411,0,941
+1777012714615,1283,HTTP Request,200,OK,Thread Group 1-5,text,true,,2360,240,9,9,https://www.saucedemo.com/,614,0,0
+1777012714615,614,HTTP Request-0,301,Moved Permanently,Thread Group 1-5,text,true,,654,120,9,9,http://www.saucedemo.com/,614,0,0
+1777012714758,1140,HTTP Request,200,OK,Thread Group 1-1,text,true,,2364,240,9,9,https://www.saucedemo.com/,471,0,0
+1777012715229,669,HTTP Request-1,200,OK,Thread Group 1-5,text,true,,1706,120,9,9,https://www.saucedemo.com/,669,0,0
+1777012714758,471,HTTP Request-0,301,Moved Permanently,Thread Group 1-1,text,true,,658,120,9,9,http://www.saucedemo.com/,471,0,0
+1777012715229,669,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,1706,120,9,9,https://www.saucedemo.com/,669,0,0
+1777012714643,1353,HTTP Request,200,OK,Thread Group 1-4,text,true,,2352,240,9,9,https://www.saucedemo.com/,586,0,0
+1777012714643,586,HTTP Request-0,301,Moved Permanently,Thread Group 1-4,text,true,,654,120,9,9,http://www.saucedemo.com/,586,0,0
+1777012715229,767,HTTP Request-1,200,OK,Thread Group 1-4,text,true,,1698,120,9,9,https://www.saucedemo.com/,767,0,0
+1777012715230,932,HTTP Request,200,OK,Thread Group 1-2,text,true,,2364,240,9,9,https://www.saucedemo.com/,668,0,0
+1777012715230,668,HTTP Request-0,301,Moved Permanently,Thread Group 1-2,text,true,,658,120,9,9,http://www.saucedemo.com/,668,0,0
+1777012715898,264,HTTP Request-1,200,OK,Thread Group 1-2,text,true,,1706,120,9,9,https://www.saucedemo.com/,264,0,0
+1777012715230,932,HTTP Request,200,OK,Thread Group 1-6,text,true,,2356,240,9,9,https://www.saucedemo.com/,668,0,0
+1777012715230,668,HTTP Request-0,301,Moved Permanently,Thread Group 1-6,text,true,,658,120,9,9,http://www.saucedemo.com/,668,0,0
+1777012715898,264,HTTP Request-1,200,OK,Thread Group 1-6,text,true,,1698,120,9,9,https://www.saucedemo.com/,264,0,0
+1777012715230,933,HTTP Request,200,OK,Thread Group 1-3,text,true,,2356,240,9,9,https://www.saucedemo.com/,668,0,0
+1777012715230,668,HTTP Request-0,301,Moved Permanently,Thread Group 1-3,text,true,,658,120,9,9,http://www.saucedemo.com/,668,0,0
+1777012715898,265,HTTP Request-1,200,OK,Thread Group 1-3,text,true,,1698,120,9,9,https://www.saucedemo.com/,265,0,0
+1777012715899,564,HTTP Request,200,OK,Thread Group 1-1,text,true,,2365,240,9,9,https://www.saucedemo.com/,263,0,0
+1777012715899,263,HTTP Request-0,301,Moved Permanently,Thread Group 1-1,text,true,,659,120,9,9,http://www.saucedemo.com/,263,0,0
+1777012716162,301,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,1706,120,9,9,https://www.saucedemo.com/,301,0,0
+1777012715899,568,HTTP Request,200,OK,Thread Group 1-5,text,true,,2360,240,9,9,https://www.saucedemo.com/,263,0,0
+1777012715899,263,HTTP Request-0,301,Moved Permanently,Thread Group 1-5,text,true,,654,120,9,9,http://www.saucedemo.com/,263,0,0
+1777012716162,305,HTTP Request-1,200,OK,Thread Group 1-5,text,true,,1706,120,9,9,https://www.saucedemo.com/,304,0,0
+1777012716163,919,HTTP Request,200,OK,Thread Group 1-6,text,true,,2356,240,9,9,https://www.saucedemo.com/,304,0,0
+1777012716164,919,HTTP Request,200,OK,Thread Group 1-3,text,true,,2357,240,9,9,https://www.saucedemo.com/,302,0,0
+1777012716163,304,HTTP Request-0,301,Moved Permanently,Thread Group 1-6,text,true,,658,120,9,9,http://www.saucedemo.com/,304,0,0
+1777012716164,303,HTTP Request-0,301,Moved Permanently,Thread Group 1-3,text,true,,659,120,9,9,http://www.saucedemo.com/,302,0,0
+1777012716467,615,HTTP Request-1,200,OK,Thread Group 1-6,text,true,,1698,120,9,9,https://www.saucedemo.com/,615,0,0
+1777012716467,616,HTTP Request-1,200,OK,Thread Group 1-3,text,true,,1698,120,9,9,https://www.saucedemo.com/,615,0,0
+1777012713539,3579,HTTP Request,200,OK,Thread Group 1-7,text,true,,2356,240,8,8,https://www.saucedemo.com/,1275,0,461
+1777012713539,1275,HTTP Request-0,301,Moved Permanently,Thread Group 1-7,text,true,,658,120,8,8,http://www.saucedemo.com/,1275,0,461
+1777012714815,2303,HTTP Request-1,200,OK,Thread Group 1-7,text,true,,1698,120,8,8,https://www.saucedemo.com/,2303,0,1775
+1777012716467,904,HTTP Request,200,OK,Thread Group 1-5,text,true,,2361,240,8,8,https://www.saucedemo.com/,615,0,0
+1777012716467,615,HTTP Request-0,301,Moved Permanently,Thread Group 1-5,text,true,,654,120,8,8,http://www.saucedemo.com/,615,0,0
+1777012717083,288,HTTP Request-1,200,OK,Thread Group 1-5,text,true,,1707,120,8,8,https://www.saucedemo.com/,288,0,0
+1777012717119,777,HTTP Request,200,OK,Thread Group 1-7,text,true,,2356,240,8,8,https://www.saucedemo.com/,253,0,0
+1777012717083,813,HTTP Request,200,OK,Thread Group 1-6,text,true,,2356,240,8,8,https://www.saucedemo.com/,287,0,0
+1777012717119,253,HTTP Request-0,301,Moved Permanently,Thread Group 1-7,text,true,,658,120,8,8,http://www.saucedemo.com/,253,0,0
+1777012717083,287,HTTP Request-0,301,Moved Permanently,Thread Group 1-6,text,true,,658,120,8,8,http://www.saucedemo.com/,287,0,0
+1777012717373,523,HTTP Request-1,200,OK,Thread Group 1-7,text,true,,1698,120,8,8,https://www.saucedemo.com/,523,0,0
+1777012717371,525,HTTP Request-1,200,OK,Thread Group 1-6,text,true,,1698,120,8,8,https://www.saucedemo.com/,525,0,0
+1777012717371,2694,HTTP Request,200,OK,Thread Group 1-5,text,true,,2361,240,8,8,https://www.saucedemo.com/,1798,0,0
+1777012717371,1798,HTTP Request-0,301,Moved Permanently,Thread Group 1-5,text,true,,654,120,8,8,http://www.saucedemo.com/,1798,0,0
+1777012719170,895,HTTP Request-1,200,OK,Thread Group 1-5,text,true,,1707,120,8,8,https://www.saucedemo.com/,895,0,0
+1777012716539,3525,HTTP Request,200,OK,Thread Group 1-10,text,true,,2360,240,8,8,https://www.saucedemo.com/,759,0,543
+1777012716539,759,HTTP Request-0,301,Moved Permanently,Thread Group 1-10,text,true,,654,120,8,8,http://www.saucedemo.com/,759,0,543
+1777012717299,2765,HTTP Request-1,200,OK,Thread Group 1-10,text,true,,1706,120,8,8,https://www.saucedemo.com/,2765,0,602
+1777012715997,4564,HTTP Request,200,OK,Thread Group 1-4,text,true,,2352,240,7,7,https://www.saucedemo.com/,2592,0,0
+1777012715997,2592,HTTP Request-0,301,Moved Permanently,Thread Group 1-4,text,true,,654,120,7,7,http://www.saucedemo.com/,2592,0,0
+1777012718591,1970,HTTP Request-1,200,OK,Thread Group 1-4,text,true,,1698,120,7,7,https://www.saucedemo.com/,1970,0,0
+1777012715541,5618,HTTP Request,200,OK,Thread Group 1-9,text,true,,2356,240,7,7,https://www.saucedemo.com/,638,0,454
+1777012715541,638,HTTP Request-0,301,Moved Permanently,Thread Group 1-9,text,true,,658,120,7,7,http://www.saucedemo.com/,638,0,454
+1777012716180,4979,HTTP Request-1,200,OK,Thread Group 1-9,text,true,,1698,120,7,7,https://www.saucedemo.com/,4979,0,4592
+1777012720562,959,HTTP Request,200,OK,Thread Group 1-4,text,true,,2352,240,7,7,https://www.saucedemo.com/,596,0,0
+1777012720562,596,HTTP Request-0,301,Moved Permanently,Thread Group 1-4,text,true,,654,120,7,7,http://www.saucedemo.com/,596,0,0
+1777012721159,362,HTTP Request-1,200,OK,Thread Group 1-4,text,true,,1698,120,7,7,https://www.saucedemo.com/,362,0,0
+1777012716162,6022,HTTP Request,200,OK,Thread Group 1-2,text,true,,2364,240,7,7,https://www.saucedemo.com/,301,0,0
+1777012716162,301,HTTP Request-0,301,Moved Permanently,Thread Group 1-2,text,true,,658,120,7,7,http://www.saucedemo.com/,301,0,0
+1777012716464,5720,HTTP Request-1,200,OK,Thread Group 1-2,text,true,,1706,120,7,7,https://www.saucedemo.com/,5720,0,0
+1777012721161,1672,HTTP Request,200,OK,Thread Group 1-9,text,true,,2356,240,6,6,https://www.saucedemo.com/,539,0,0
+1777012721161,539,HTTP Request-0,301,Moved Permanently,Thread Group 1-9,text,true,,658,120,6,6,http://www.saucedemo.com/,539,0,0
+1777012721701,1132,HTTP Request-1,200,OK,Thread Group 1-9,text,true,,1698,120,6,6,https://www.saucedemo.com/,1132,0,0
+1777012717898,5650,HTTP Request,200,OK,Thread Group 1-7,text,true,,2356,240,6,6,https://www.saucedemo.com/,2257,0,0
+1777012717898,2257,HTTP Request-0,301,Moved Permanently,Thread Group 1-7,text,true,,658,120,6,6,http://www.saucedemo.com/,2257,0,0
+1777012720155,3393,HTTP Request-1,200,OK,Thread Group 1-7,text,true,,1698,120,6,6,https://www.saucedemo.com/,3393,0,0
+1777012714541,9102,HTTP Request,200,OK,Thread Group 1-8,text,true,,2364,240,6,6,https://www.saucedemo.com/,215,0,33
+1777012714541,215,HTTP Request-0,301,Moved Permanently,Thread Group 1-8,text,true,,658,120,6,6,http://www.saucedemo.com/,215,0,33
+1777012714757,8886,HTTP Request-1,200,OK,Thread Group 1-8,text,true,,1706,120,6,6,https://www.saucedemo.com/,8886,0,8655
+1777012721521,2205,HTTP Request,200,OK,Thread Group 1-4,text,true,,2352,240,6,6,https://www.saucedemo.com/,1311,0,0
+1777012721521,1312,HTTP Request-0,301,Moved Permanently,Thread Group 1-4,text,true,,654,120,6,6,http://www.saucedemo.com/,1311,0,0
+1777012722832,894,HTTP Request-1,200,OK,Thread Group 1-4,text,true,,1698,120,6,6,https://www.saucedemo.com/,894,0,0
+1777012722832,1136,HTTP Request,200,OK,Thread Group 1-9,text,true,,2356,240,5,5,https://www.saucedemo.com/,803,0,0
+1777012722832,803,HTTP Request-0,301,Moved Permanently,Thread Group 1-9,text,true,,658,120,5,5,http://www.saucedemo.com/,803,0,0
+1777012723635,333,HTTP Request-1,200,OK,Thread Group 1-9,text,true,,1698,120,5,5,https://www.saucedemo.com/,333,0,0
+1777012717898,6352,HTTP Request,200,OK,Thread Group 1-6,text,true,,2356,240,5,5,https://www.saucedemo.com/,3996,0,0
+1777012717898,3996,HTTP Request-0,301,Moved Permanently,Thread Group 1-6,text,true,,658,120,5,5,http://www.saucedemo.com/,3996,0,0
+1777012721895,2355,HTTP Request-1,200,OK,Thread Group 1-6,text,true,,1698,120,5,5,https://www.saucedemo.com/,2354,0,0
+1777012723547,1092,HTTP Request,200,OK,Thread Group 1-7,text,true,,2356,240,4,4,https://www.saucedemo.com/,200,0,0
+1777012720066,4573,HTTP Request,200,OK,Thread Group 1-10,text,true,,2360,240,4,4,https://www.saucedemo.com/,4183,0,0
+1777012720066,4183,HTTP Request-0,301,Moved Permanently,Thread Group 1-10,text,true,,654,120,4,4,http://www.saucedemo.com/,4183,0,0
+1777012724248,391,HTTP Request-1,200,OK,Thread Group 1-10,text,true,,1706,120,4,4,https://www.saucedemo.com/,391,0,0
+1777012723547,200,HTTP Request-0,301,Moved Permanently,Thread Group 1-7,text,true,,658,120,4,4,http://www.saucedemo.com/,200,0,0
+1777012723748,891,HTTP Request-1,200,OK,Thread Group 1-7,text,true,,1698,120,4,4,https://www.saucedemo.com/,891,0,0
+1777012723968,798,HTTP Request,200,OK,Thread Group 1-9,text,true,,2356,240,4,4,https://www.saucedemo.com/,671,0,0
+1777012723968,671,HTTP Request-0,301,Moved Permanently,Thread Group 1-9,text,true,,658,120,4,4,http://www.saucedemo.com/,671,0,0
+1777012724639,127,HTTP Request-1,200,OK,Thread Group 1-9,text,true,,1698,120,4,4,https://www.saucedemo.com/,127,0,0
+1777012724639,166,HTTP Request,200,OK,Thread Group 1-7,text,true,,2358,240,4,4,https://www.saucedemo.com/,56,0,0
+1777012724639,57,HTTP Request-0,301,Moved Permanently,Thread Group 1-7,text,true,,659,120,4,4,http://www.saucedemo.com/,56,0,0
+1777012724696,109,HTTP Request-1,200,OK,Thread Group 1-7,text,true,,1699,120,4,4,https://www.saucedemo.com/,109,0,0
+1777012724639,199,HTTP Request,200,OK,Thread Group 1-10,text,true,,2360,240,3,3,https://www.saucedemo.com/,125,0,0
+1777012724639,126,HTTP Request-0,301,Moved Permanently,Thread Group 1-10,text,true,,654,120,3,3,http://www.saucedemo.com/,125,0,0
+1777012724765,73,HTTP Request-1,200,OK,Thread Group 1-10,text,true,,1706,120,3,3,https://www.saucedemo.com/,73,0,0
+1777012724766,501,HTTP Request,200,OK,Thread Group 1-9,text,true,,2357,240,3,3,https://www.saucedemo.com/,72,0,0
+1777012724766,72,HTTP Request-0,301,Moved Permanently,Thread Group 1-9,text,true,,659,120,3,3,http://www.saucedemo.com/,72,0,0
+1777012724839,428,HTTP Request-1,200,OK,Thread Group 1-9,text,true,,1698,120,3,3,https://www.saucedemo.com/,428,0,0
+1777012724839,504,HTTP Request,200,OK,Thread Group 1-10,text,true,,2360,240,2,2,https://www.saucedemo.com/,427,0,0
+1777012724839,427,HTTP Request-0,301,Moved Permanently,Thread Group 1-10,text,true,,654,120,2,2,http://www.saucedemo.com/,427,0,0
+1777012725267,76,HTTP Request-1,200,OK,Thread Group 1-10,text,true,,1706,120,2,2,https://www.saucedemo.com/,76,0,0
+1777012725344,162,HTTP Request,200,OK,Thread Group 1-10,text,true,,2360,240,2,2,https://www.saucedemo.com/,102,0,0
+1777012725344,102,HTTP Request-0,301,Moved Permanently,Thread Group 1-10,text,true,,654,120,2,2,http://www.saucedemo.com/,102,0,0
+1777012725446,60,HTTP Request-1,200,OK,Thread Group 1-10,text,true,,1706,120,2,2,https://www.saucedemo.com/,60,0,0
+1777012723644,4051,HTTP Request,200,OK,Thread Group 1-8,text,true,,2364,240,1,1,https://www.saucedemo.com/,323,0,0
+1777012723644,323,HTTP Request-0,301,Moved Permanently,Thread Group 1-8,text,true,,658,120,1,1,http://www.saucedemo.com/,323,0,0
+1777012723968,3727,HTTP Request-1,200,OK,Thread Group 1-8,text,true,,1706,120,1,1,https://www.saucedemo.com/,3726,0,0
+1777012727695,732,HTTP Request,200,OK,Thread Group 1-8,text,true,,2364,240,1,1,https://www.saucedemo.com/,342,0,0
+1777012727695,342,HTTP Request-0,301,Moved Permanently,Thread Group 1-8,text,true,,658,120,1,1,http://www.saucedemo.com/,342,0,0
+1777012728037,390,HTTP Request-1,200,OK,Thread Group 1-8,text,true,,1706,120,1,1,https://www.saucedemo.com/,390,0,0
+1777012728428,724,HTTP Request,200,OK,Thread Group 1-8,text,true,,2364,240,1,1,https://www.saucedemo.com/,193,0,0
+1777012728428,193,HTTP Request-0,301,Moved Permanently,Thread Group 1-8,text,true,,658,120,1,1,http://www.saucedemo.com/,193,0,0
+1777012728621,531,HTTP Request-1,200,OK,Thread Group 1-8,text,true,,1706,120,1,1,https://www.saucedemo.com/,531,0,0
+1777012729152,262,HTTP Request,200,OK,Thread Group 1-8,text,true,,2365,240,1,1,https://www.saucedemo.com/,49,0,0
+1777012729152,49,HTTP Request-0,301,Moved Permanently,Thread Group 1-8,text,true,,658,120,1,1,http://www.saucedemo.com/,49,0,0
+1777012729201,213,HTTP Request-1,200,OK,Thread Group 1-8,text,true,,1707,120,1,1,https://www.saucedemo.com/,213,0,0
